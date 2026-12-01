@@ -1,0 +1,22 @@
+/target/
+/dist/
+/Output/
+
+# Local editors and operating-system metadata
+/.vs/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local test runs and generated CAM output
+*.log
+*.tmp
+*.bak
+*.ocam
+*.tap
+*.gcode
+*.nc
+.env
+.env.local
